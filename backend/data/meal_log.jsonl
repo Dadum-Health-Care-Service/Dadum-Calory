@@ -1,0 +1,3 @@
+{"id": "efdeea85-07e6-44ce-b8c6-2d43222df1f5", "label": "pizza", "calories": 666, "protein_g": 19, "fat_g": 25, "carbs_g": 90, "fiber_g": 4, "grams": 280, "timestamp": "2025-09-12T07:42:44.186000+00:00", "day": "2025-09-12", "source": "camera"}
+{"id": "b0248fbb-1805-4509-8f2a-758e8f4def89", "label": "salad", "calories": 14, "protein_g": 1, "fat_g": 0, "carbs_g": 2, "fiber_g": 1, "grams": 65, "timestamp": "2025-09-12T07:43:08.399000+00:00", "day": "2025-09-12", "source": "camera"}
+{"id": "84181d1c-9fdf-444b-b088-233645af96f4", "label": "pasta", "calories": 589, "protein_g": 22, "fat_g": 3, "carbs_g": 115, "fiber_g": 7, "grams": 375, "timestamp": "2025-09-12T07:52:23.828000+00:00", "day": "2025-09-12", "source": "camera"}
